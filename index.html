@@ -1,29 +1,33 @@
 <!DOCTYPE html>
-<html>
+<html lang="ru">
 <head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" type="text/css" href="/src/styles/index.css"/>
-    <link rel="stylesheet" type="text/css" href="/src/styles/game-header.css"/>
-    <link rel="stylesheet" type="text/css" href="/src/styles/game-field.css"/>
-    <title>isu-frontend-minesweeper</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/src/styles/index.css">
+    <link rel="stylesheet" href="/src/styles/game-header.css">
+    <link rel="stylesheet" href="/src/styles/game-field.css">
+    <title>Сапёр</title>
 </head>
 <body>
-    <header>
-        <p class="header__game_name">Игра в саппера (крутая)</p>
-        <div class="header__control-panel">
-            <p class="game-header__timer">00:00 </p>
-            <button class="button game-header__button-new-game">Новая игра</button>
-        </div>
-        <p class="game-header__game-status">Нажми на любую ячейку чтобы начать игру!ч</p>
-        <div class="game-field">
-        </div>
-    </header>
+    <main>
+        <header>
+            <h1><img class="bomb" src="/bomb.svg" alt="">Сапёр</h1>
+            <div class="header__control-panel">
+                <div><i class="flag" aria-hidden="true"></i><span id="mines"></span></div>
+                <button id="restart">Новая игра</button>
+            </div>
+            <p role="status"></p>
+        </header>
+        <div class="game-field" role="group" aria-label="Игровое поле"></div>
+        <footer>
+            <span><b>ЛКМ</b> открыть</span>
+            <span><b>ПКМ</b> поставить флажок</span>
+        </footer>
+        <details>
+            <summary>Как играть с клавиатуры?</summary>
+            Стрелками выбирай клетку. Пробел или Enter открывает её. Зажми Ctrl и нажми Пробел или Enter, чтобы поставить или убрать флажок.
+        </details>
+    </main>
     <script type="module" src="/src/js/index.js"></script>
 </body>
 </html>
