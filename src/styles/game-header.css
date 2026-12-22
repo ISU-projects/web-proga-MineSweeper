@@ -1,0 +1,65 @@
+h1 {
+    margin: 0 0 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .22em;
+    font-size: clamp(38px, 10vw, 52px);
+    letter-spacing: -.055em;
+}
+
+h1 .bomb {
+    width: .9em;
+}
+
+.header__control-panel {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+}
+
+.header__control-panel div {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font: bold clamp(18px, 5vw, 24px) monospace;
+}
+
+#restart {
+    background: #ffce47;
+    border: 2px solid;
+    border-radius: 7px;
+    padding: 8px clamp(10px, 4vw, 24px);
+    box-shadow: 0 3px;
+    font-weight: bold;
+}
+
+#restart:hover {
+    background: #ffdb70;
+}
+
+#restart:active {
+    transform: translateY(3px);
+    box-shadow: none;
+}
+
+.flag {
+    display: block;
+    width: 1em;
+    height: 1em;
+    background: #17273c;
+    clip-path: polygon(53% 0, 68% 0, 68% 85%, 94% 85%, 94% 100%, 20% 100%, 20% 85%, 53% 85%, 53% 60%, 0 30%);
+}
+
+.flag::before {
+    content: '';
+    display: block;
+    background: #ed392c;
+    height: 62%;
+}
+
+p {
+    min-height: 1lh;
+    margin: 17px 0 12px;
+    font-size: clamp(14px, 3.7vw, 16px);
+}

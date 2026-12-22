@@ -1,0 +1,60 @@
+.game-field {
+    display: grid;
+    grid-template-columns: repeat(var(--size), 1fr);
+    gap: 1px;
+    background: #233750;
+    border: 3px solid #17273c;
+    border-radius: 6px;
+    box-shadow: 3px 4px #17273c;
+    overflow: hidden;
+    container-type: inline-size;
+    user-select: none;
+}
+
+.cell {
+    display: grid;
+    place-items: center;
+    aspect-ratio: 1;
+    min-width: 0;
+    border: 0;
+    background: #78ade8;
+    box-shadow: inset 2px 2px #bddfff, inset -3px -4px #447bb9;
+    font: bold 5cqw/1 Arial, sans-serif;
+}
+
+.cell:hover:not(.open) {
+    background: #9dcaff;
+}
+
+.cell:focus-visible {
+    outline: 3px solid #ffda44;
+    outline-offset: -4px;
+    position: relative;
+}
+
+.cell.open {
+    cursor: default;
+    background: #e8ebea;
+    box-shadow: none;
+}
+
+.cell.open:focus-visible {
+    outline-color: #da6d00;
+}
+
+.cell .bomb {
+    width: 70%;
+}
+
+.cell.hit, .cell.wrong {
+    background: #ff7461;
+}
+
+.number1 { color: #1556b9; }
+.number2 { color: #137044; }
+.number3 { color: #c52e20; }
+.number4 { color: #553491; }
+.number5 { color: #862318; }
+.number6 { color: #076f77; }
+.number7 { color: #151515; }
+.number8 { color: #515966; }
