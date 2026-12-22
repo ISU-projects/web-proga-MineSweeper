@@ -1,13 +1,29 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>minesweeper</title>
-  </head>
-  <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
-  </body>
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" type="text/css" href="/src/styles/index.css"/>
+    <link rel="stylesheet" type="text/css" href="/src/styles/game-header.css"/>
+    <link rel="stylesheet" type="text/css" href="/src/styles/game-field.css"/>
+    <title>isu-frontend-minesweeper</title>
+</head>
+<body>
+    <header>
+        <p class="header__game_name">Игра в саппера (крутая)</p>
+        <div class="header__control-panel">
+            <p class="game-header__timer">00:00 </p>
+            <button class="button game-header__button-new-game">Новая игра</button>
+        </div>
+        <p class="game-header__game-status">Нажми на любую ячейку чтобы начать игру!ч</p>
+        <div class="game-field">
+        </div>
+    </header>
+    <script type="module" src="/src/js/index.js"></script>
+</body>
 </html>
